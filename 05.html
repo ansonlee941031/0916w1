@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>修改會員資料</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="06.css" />
+    
+  </head>
+  <body>
+    <div class="container">
+      <div class="container">
+        <h1>修改會員資料</h1>
+        <form>
+          <fieldset>
+            <label for="email">電子郵件：</label>
+            <input type="email" id="email" name="email" /><br/>
+            <label for="account">帳號：</label>
+            <input type="text" id="name" name="name" size="10" placeholder="請輸入帳號" maxlength="10" required /><br/>
+            <label for="pw">密碼：</label>
+            <input type="password" id="pw" name="pw" placeholder="請輸入密碼" maxlength="10" required /><br/>
+            <label for="phone">手機：</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{4}-[0-9]{3}-[0-9]{3}" placeholder="XXXX-XXX-XXX" /><br/>
+            <label for="birthdaytime">出生年月日：</label>
+            <input type="datetime-local" id="birthdaytime" name="birthdaytime" /><br/>
+            <label for="class">班級：</label>
+            <input type="radio" id="1-1" name="class" value="資管一甲" />
+            <label for="1-1">資管一甲</label>
+            <input type="radio" id="1-2" name="class" value="資管一乙" />
+            <label for="1-2">資管一乙</label><br/>
+          </fieldset>
+
+          <fieldset style="background-color: darkblue; color: white;">
+            <label for="like">對資管系喜好程度：0%</label>
+            <input type="range" id="like" name="like" min="0" max="100" />
+            <label for="like">100%</label>
+          </fieldset>
+
+          <fieldset align="center">
+            <input type="submit" value="送出" style="background-color: darkblue; color: white;" />
+          </fieldset>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
+
